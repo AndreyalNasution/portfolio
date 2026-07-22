@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Daftar Pesan</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/pesan.html">Lihat Pesan</a>
+    </nav>
+    <div class="container">
+      <h1>Pesan Masuk</h1>
+      <div id="daftar-pesan"></div>
+    </div>
+    <script>
+      fetch("/lihat-pesan")
+        .then(function(res) { return res.json(); })
+        .then(function(data) {
+          let html = "";
+          data.forEach(function(p) {
+            html += `<div class="kartu-pesan">
+              <p><strong>${p.nama}</strong></p>
+              <p>${p.pesan}</p>
+              <small>${p.waktu}</small>
+            </div>`;
+          });
+          document.getElementById("daftar-pesan").innerHTML = html;
+        });
+    </script>
+  </body>
+</html>

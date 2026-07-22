@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Portfolio Andre</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body> 
+    <nav>
+  <a href="#">Home</a>
+  <a href="#skill">Skill</a>
+  <a href="#kontak">Kontak</a>
+  <button onclick="gantiTema()">🌙 Dark / Light</button>
+</nav>
+
+    <div class="container">
+      <h1>Halo, saya Andreyal Nasution</h1>
+      <button onclick="sapaSaya()">Sapa Saya!</button>
+      <img src="foto.jpeg" alt="Foto Andre" width="130">
+      <p>Saya mahasiswa S1 Pendidikan Teknologi Informatika Universitas Negeri Medan</p>
+
+      <h2 id="tentang">Tentang Saya</h2>
+      <p>Saya sekarang mahasiswa semester 5 Pendidikan Teknologi Informatika. Saya sedang belajar mendalami skill editing dan web development.</p>
+
+      <h2 id="skill">Skill</h2>
+      <p>Saya bisa editing, ngoding, dan kerja bersama tim.</p>
+      <ul id="daftar-skill"></ul>
+
+      <h2 id="kontak">Kontak</h2>
+      <p>Email: andrenasution992@gmail.com</p>
+      <a href="mailto:andrenasution992@gmail.com" class="tombol">Kirim Email</a>
+      <div id="form-kontak">
+  <input type="text" id="namaTamu" placeholder="Nama kamu siapa?">
+  <button onclick="sambut()">Kirim Salam</button>
+  <p id="pesanBalas"></p>
+</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
